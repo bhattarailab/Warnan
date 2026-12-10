@@ -1,0 +1,11 @@
+torch
+torchvision
+transformers>=5.0
+peft
+accelerate
+datasets
+tokenizers
+huggingface-hub
+sentencepiece
+wandb
+numpy
