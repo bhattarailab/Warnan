@@ -3,7 +3,7 @@
 #SBATCH --nodes=1
 #SBATCH --ntasks-per-node=1
 #SBATCH --cpus-per-task=64
-#SBATCH --mem=400G
+#SBATCH --mem=200G
 #SBATCH --time=08:00:00
 #SBATCH --output=logs/%x_%j.log
 
